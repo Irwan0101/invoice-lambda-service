@@ -1,0 +1,5 @@
+fastapi
+mangum
+reportlab
+pydantic
+uvicorn
